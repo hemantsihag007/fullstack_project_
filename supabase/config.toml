@@ -1,0 +1,7 @@
+project_id = "jgeyvsxcygamzmcwzawa"
+
+[functions.ai-chat-reply]
+verify_jwt = false
+
+[functions.ai-ticket-assist]
+verify_jwt = false
